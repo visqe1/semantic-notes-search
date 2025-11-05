@@ -1,0 +1,100 @@
+.upload {
+  max-width: 400px;
+}
+
+.dropzone {
+  border: 1px dashed var(--border);
+  border-radius: 6px;
+  padding: 48px 24px;
+  text-align: center;
+  cursor: pointer;
+  margin-bottom: 12px;
+  transition: all 0.15s;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dropzone:hover {
+  border-color: var(--text-dim);
+  background: var(--bg-card);
+}
+
+.dropzone.has-file {
+  border-color: var(--accent);
+  border-style: solid;
+  background: var(--accent-dim);
+}
+
+.dropzone .label {
+  font-family: var(--mono);
+  font-size: 0.9rem;
+  color: var(--text-dim);
+}
+
+.dropzone .hint {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  opacity: 0.6;
+}
+
+.dropzone .filename {
+  font-family: var(--mono);
+  font-size: 0.9rem;
+  color: var(--accent);
+}
+
+.tags-input {
+  width: 100%;
+  padding: 10px 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--text);
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+}
+
+.tags-input:focus {
+  outline: none;
+  border-color: var(--text-dim);
+}
+
+.tags-input::placeholder {
+  color: var(--text-dim);
+  opacity: 0.6;
+}
+
+.upload button {
+  width: 100%;
+  padding: 10px;
+  background: var(--accent);
+  color: #000;
+  border: none;
+  border-radius: 4px;
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: opacity 0.15s;
+}
+
+.upload button:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.upload button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.msg {
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  margin-top: 12px;
+  color: var(--accent);
+}
+
+.msg.error {
+  color: #ff6b6b;
+}

@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'IBM Plex Sans', -apple-system, sans-serif;
+  background: #0d0d0d;
+  color: #e8e8e8;
+  line-height: 1.6;
+}
+
+:root {
+  --bg: #0d0d0d;
+  --bg-card: #161616;
+  --bg-hover: #1f1f1f;
+  --border: #2a2a2a;
+  --accent: #c9f264;
+  --accent-dim: rgba(201, 242, 100, 0.15);
+  --text: #e8e8e8;
+  --text-dim: #777;
+  --mono: 'IBM Plex Mono', monospace;
+}
+
+::selection {
+  background: var(--accent);
+  color: #000;
+}
+
+input, button, select {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}

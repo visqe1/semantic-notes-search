@@ -1,0 +1,173 @@
+.search > input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 1rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--text);
+  margin-bottom: 12px;
+}
+
+.search > input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.search > input::placeholder {
+  color: var(--text-dim);
+  opacity: 0.6;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.mode-toggle {
+  display: flex;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.mode-toggle button {
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  padding: 6px 12px;
+  background: transparent;
+  border: none;
+  color: var(--text-dim);
+  transition: all 0.15s;
+}
+
+.mode-toggle button:first-child {
+  border-right: 1px solid var(--border);
+}
+
+.mode-toggle button:hover {
+  color: var(--text);
+}
+
+.mode-toggle button.active {
+  background: var(--accent);
+  color: #000;
+}
+
+.filters select, .filters > input {
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  padding: 6px 10px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--text);
+}
+
+.filters > input {
+  width: 100px;
+}
+
+.filters select:focus, .filters > input:focus {
+  outline: none;
+  border-color: var(--text-dim);
+}
+
+.mode-hint {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  margin-bottom: 16px;
+  opacity: 0.7;
+}
+
+.status {
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  padding: 24px 0;
+}
+
+.results {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.result {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 14px 16px;
+  cursor: pointer;
+  transition: all 0.1s;
+}
+
+.result:hover, .result.selected {
+  border-color: var(--text-dim);
+}
+
+.result.expanded {
+  border-color: var(--accent);
+}
+
+.result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.result-header .filename {
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.result-header .filetype {
+  color: var(--text-dim);
+  font-weight: 400;
+}
+
+.result-header .score {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  background: var(--accent-dim);
+  color: var(--accent);
+  padding: 2px 8px;
+  border-radius: 3px;
+}
+
+.result-tags {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.result-tags span {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  color: var(--text-dim);
+  background: var(--bg-hover);
+  padding: 2px 8px;
+  border-radius: 3px;
+}
+
+.snippet {
+  font-size: 0.9rem;
+  color: var(--text-dim);
+  line-height: 1.6;
+}
+
+.result.expanded .snippet {
+  color: var(--text);
+}
+
+.snippet mark {
+  background: var(--accent-dim);
+  color: var(--accent);
+  padding: 0 2px;
+  border-radius: 2px;
+}
